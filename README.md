@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0567-permutation-in-string) |
+| [1021-remove-outermost-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1021-remove-outermost-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1768-merge-strings-alternately](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1768-merge-strings-alternately) |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0094-binary-tree-inorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0496-next-greater-element-i) |
+| [1021-remove-outermost-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1021-remove-outermost-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -396,4 +398,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0020-valid-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
