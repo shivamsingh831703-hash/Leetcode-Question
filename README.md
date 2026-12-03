@@ -289,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0094-binary-tree-inorder-traversal) |
+| [0225-implement-stack-using-queues](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0225-implement-stack-using-queues) |
 | [0496-next-greater-element-i](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0496-next-greater-element-i) |
 | [1021-remove-outermost-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1021-remove-outermost-parentheses) |
 ## Monotonic Stack
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0225-implement-stack-using-queues) |
 | [0303-range-sum-query-immutable](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0303-range-sum-query-immutable) |
 ## Geometry
 |  |
@@ -399,4 +401,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1021-remove-outermost-parentheses) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
