@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0567-permutation-in-string) |
 | [0633-sum-of-square-numbers](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0633-sum-of-square-numbers) |
+| [0844-backspace-string-compare](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1768-merge-strings-alternately) |
 | [3794-reverse-string-prefix](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/3794-reverse-string-prefix) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1021-remove-outermost-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1929-concatenation-of-array) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/3477-fruits-into-baskets-ii) |
@@ -293,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0094-binary-tree-inorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0225-implement-stack-using-queues) |
 | [0496-next-greater-element-i](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0496-next-greater-element-i) |
+| [0844-backspace-string-compare](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1021-remove-outermost-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1544-make-the-string-great](https://github.com/shivamsingh831703-hash/Leetcode-Question/tree/master/1544-make-the-string-great) |
